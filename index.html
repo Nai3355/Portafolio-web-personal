@@ -37,5 +37,48 @@
         © 2026 Zenai Del Valle Tamayo Diego
     </footer>
 </main>
+<!-- ===== BOT / ASISTENTE VIRTUAL ===== -->
+<div id="chat-widget">
+
+  <!-- Botón flotante -->
+  <button id="chat-toggle" aria-label="Abrir asistente virtual">
+    💬
+  </button>
+
+  <!-- Ventana del chat -->
+  <div id="chat-window" class="chat-hidden">
+    <div class="chat-header">
+      <span>Asistente virtual</span>
+      <button id="chat-close" aria-label="Cerrar">✕</button>
+    </div>
+
+    <div id="chat-messages">
+      <div class="msg bot">
+        ¡Hola! 👋 Soy el asistente virtual de Zenai. Pregúntame por sus
+        <strong>habilidades</strong>, <strong>formación</strong> o
+        <strong>contacto</strong>.
+      </div>
+    </div>
+
+    <form id="chat-form">
+      <input
+        type="text"
+        id="chat-input"
+        placeholder="Escribe tu pregunta..."
+        autocomplete="off"
+      />
+      <button type="submit">Enviar</button>
+    </form>
+
+    <a
+      id="chat-telegram"
+      href="https://t.me/TU_USUARIO_DE_TELEGRAM"
+      target="_blank"
+      rel="noopener"
+    >
+      Contactar por Telegram
+    </a>
+  </div>
+</div>
 </body>
 </html>
